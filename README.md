@@ -1,6 +1,6 @@
 # Arkties jūros ledo ploto laiko eilutės analizė ir prognozavimas (1979–2025)
 
-Mėnesinės Arkties jūros ledo ploto eilutės analizė R kalba: nuo duomenų nuskaitymo ir stacionarumo testų iki modelių palyginimo ir prognozių vertinimo testo imtyje. Laiko eilučių analizės kurso projektas, 2026 m.
+Mėnesinės Arkties jūros ledo ploto eilutės analizė R kalba: nuo duomenų nuskaitymo ir stacionarumo testų iki modelių palyginimo ir prognozių vertinimo testo imtyje. Laiko eilučių analizės kurso projektas, 2026 m. Darbas atliktas kaip studijų kurso atsiskaitymo dalis.
 
 ![Arkties jūros ledo plotas 1979–2025](figures/laiko_grafikas.png)
 
@@ -19,8 +19,6 @@ Mėnesinės Arkties jūros ledo ploto eilutės analizė R kalba: nuo duomenų nu
 - **Laikotarpis:** 1979-01–2025-12, 564 mėnesiniai stebėjimai. Mokymo imtis 1979–2020 m. (504 mėn.), testo imtis 2021–2025 m. (60 mėn.).
 - **Trūkstamos reikšmės:** 1987-12 ir 1988-01 (palydovo gedimas). Įrašytos regresija, įvertinta tik mokymo imtyje.
 - **Šaltinio pasikeitimas:** nuo 2025-01 duomenys gaunami iš AMSR2 prietaiso (NSIDC-0803), anksčiau – iš SSMIS (NSIDC-0051). Visi AMSR2 mėnesiai patenka tik į testo imtį, o tikslumas papildomai perskaičiuotas be jų.
-
-Repozitorijoje yra 2026-12-06 atsisiųsta duomenų kopija, todėl rezultatus galima atkurti tiksliai.
 
 ## Analizės eiga
 
