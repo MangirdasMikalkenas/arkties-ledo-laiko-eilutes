@@ -83,7 +83,6 @@ Paketų versijos: forecast 9.0.2, urca 1.3.4, uroot 2.1.3, FinTS 0.4.9, ggplot2 
 ├── README.md
 ├── arkties_ledo_analize.ipynb                      # užrašų knygelė su kodu ir rezultatais
 ├── arkties_ledo_analize.html                       # ta pati ataskaita HTML formatu
-├── NSIDC_N_extent_v4.0_atsisiusta_2026-12-06.csv   # naudota duomenų kopija
 └── figures/                                        # README grafikai
 ```
 
